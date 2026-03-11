@@ -1,0 +1,20 @@
+{
+  "template_name": "chatml_format",
+  "system_prefix": "<|im_start|>system\n",
+  "system_suffix": "<|im_end|>\n",
+  "user_prefix": "<|im_start|>user\n",
+  "user_suffix": "<|im_end|>\n",
+  "assistant_prefix": "<|im_start|>assistant\n",
+  "assistant_suffix": "<|im_end|>\n",
+  "description": "ChatML format template for cybersecurity domain conversations",
+  "special_tokens": {
+    "bos_token": "<|im_start|>",
+    "eos_token": "<|im_end|>",
+    "pad_token": "<pad>"
+  },
+  "formatting": {
+    "add_generation_prompt": true,
+    "message_separator": "",
+    "turn_separator": ""
+  }
+}
